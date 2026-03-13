@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>BOM elementlari</h1>
+    <input type="text">
+    <button onclick="bajar()">OK</button>
+    <button onclick="yangilash()">sahifani yangilash</button>
+    <button onclick="ortga()">orqaga</button>
+    <script>
+        // window.alert("SALOM")
+        function bajar(){
+            location.href = "https://axvsertifikat.uz/"
+        }
+        function yangilash(){
+            location.reload()
+        }
+        function ortga(){
+            history.back() // ortga
+            //history.forward()// oldinga
+        }
+        // let x = prompt("MATN KIRITNG")
+        // alert(x)
+
+        let y = confirm("TASDIQLAYSIZMI")
+        alert(y)
+    </script>
+</body>
+</html>
+
+
